@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho 3</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="./js/components.js"></script>
+    <script type="module" src="./js/dashboard.js"></script>
+</head>
+<body>
+    <app-header></app-header>
+
+    <main class="wide-main">
+        <h2>Consumo das APIS</h2>
+        <p>Dados</p>
+        
+        <div id="loader" class="loader">Carregando dados...</div>
+        
+        <div id="gridArea" class="grid hidden">
+            </div>
+        <div id="dashError" class="error hidden"></div>
+    </main>
+
+    <app-footer></app-footer>
+</body>
+</html>
